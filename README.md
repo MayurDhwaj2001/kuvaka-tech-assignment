@@ -2,7 +2,7 @@
 
 This project is a fully functional, responsive, and visually appealing frontend for a Gemini-style conversational AI chat application, built as a part of the frontend developer assignment for Kuvaka Tech.
 
-**Live Demo URL:** [Your Deployed Link Here]
+**Live Demo URL:** https://kuvaka-tech-assignment-4jkj.onrender.com
 
 ---
 
@@ -31,7 +31,7 @@ This project is a fully functional, responsive, and visually appealing frontend 
 
 1.  **Clone the repository:**
     ```bash
-    git clone [your-repo-url]
+    git clone https://github.com/MayurDhwaj2001/kuvaka-tech-assignment.git
     ```
 2.  **Navigate to the project directory:**
     ```bash
